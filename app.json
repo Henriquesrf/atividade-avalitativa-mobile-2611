@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Vagas e Senhas",
+    "slug": "atividades-vagas-e-senhas",
+    "scheme": "vagasesenhas",
+    "version": "1.0.0",
+    "plugins": ["expo-router"]
+  }
+}
